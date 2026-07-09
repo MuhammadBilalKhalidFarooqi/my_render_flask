@@ -11,7 +11,7 @@ def receive_data():
         return jsonify({'error' : 'there is no data'}) , 400
     user_msg = data['value']
     print(f"python got this data: {data}")
-    reply_send = {'AI response: ' : user_msg}
+    reply_send = {'child in med bay response: ' : user_msg}
 
     
     return jsonify({"reply" : reply_send}), 200
